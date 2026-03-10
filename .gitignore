@@ -1,0 +1,13 @@
+*.zip
+*.tar.gz
+*.pth
+*.pt
+*.h5
+__pycache__/
+*.pyc
+/result/
+/dataset/
+/datasets/
+/result_image/
+
+/model/dinov3-vitl16-pretrain-sat493m/
